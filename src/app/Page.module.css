@@ -1,0 +1,49 @@
+.page {
+  background-color: #ffffff;
+  padding: 3rem 0;
+  text-align: left;
+}
+
+.page h1 {
+  text-align: center;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.page h2 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.5rem;
+  margin-top: 2.5rem;
+}
+
+.page p,
+.page ul {
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.page ul {
+  padding-left: 25px;
+  list-style-type: square;
+}
+
+.page .italic {
+  font-style: italic;
+  color: #555;
+  text-align: center;
+  display: block;
+  margin: 2rem 0;
+}
+
+.imageContainer {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.imageCaption {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
